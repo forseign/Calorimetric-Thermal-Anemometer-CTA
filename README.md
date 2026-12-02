@@ -101,9 +101,8 @@ The repository is maintained as a continuously updated record of the design iter
 
 ## 10. Authors
 
- - Arsh Malik | M.Sc. in EEE, Sensor Systems Engineering  
- - Sofia Aikaterini Michanetzi | M.Sc. in EEE, Sensor Systems Engineering
- - Song Xin | M.Sc. in EEE, Sensor Systems Engineering
- - Nora Chen | M.Sc. in EEE, Sensor Systems Engineering
- - Imperial College London
+ - Arsh Malik | M.Sc. in EEE, Sensor Systems Engineering | Imperial College London
+ - Sofia Aikaterini Michanetzi | M.Sc. in EEE, Sensor Systems Engineering | Imperial College London
+ - Song Xin | M.Sc. in EEE, Sensor Systems Engineering | Imperial College London
+ - Nora Chen | M.Sc. in EEE, Sensor Systems Engineering | Imperial College London
  
