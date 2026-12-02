@@ -105,4 +105,5 @@ The repository is maintained as a continuously updated record of the design iter
  - Sofia Aikaterini Michanetzi | M.Sc. in EEE, Sensor Systems Engineering
  - Song Xin | M.Sc. in EEE, Sensor Systems Engineering
  - Nora Chen | M.Sc. in EEE, Sensor Systems Engineering
-// Imperial College London
+ - Imperial College London
+ 
