@@ -89,9 +89,9 @@ Read it as: |      Tool / Technology     |                   Application        
 
 - |       Altium Designer      |         Schematic capture and PCB design       |
 - |          LTspice           |                Circuit simulation              |
-- |        Arduino Mega        |     Embedded control and data acquisition      |
+- |        STM32-NUCLEO        |     Embedded control and data acquisition      |
 - |           Python           | Experimental data processing and visualisation |
-- |          SPI         |              Peripheral communication          |
+- |            SPI             |              Peripheral communication          |
 
 ## 9. Project Status
 
