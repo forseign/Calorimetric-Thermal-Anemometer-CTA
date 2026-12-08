@@ -19,4 +19,3 @@ The `.SLDPRT` files are SolidWorks part documents and should be treated as the e
 3. Preview the sliced model, paying particular attention to openings and mating surfaces.
 4. Print the parts and check their fit before assembling the sensor head.
 
-No printer-specific settings or verified dimensions are prescribed here. Confirm these in the CAD model and slicer before printing.
