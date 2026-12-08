@@ -1,45 +1,90 @@
 # DACTA — Differentially-Asymmetric Calorimetric Thermal Anemometer
 
-**Custom PCB Design | Simulation | Hardware Development | Experimental Validation**
+**Custom PCB design | Simulation | Firmware and data acquisition | Experimental validation**
 
-## 1. Project Overview
+## Project overview
 
-The system employs a central heating element and two temperature sensors (T1 and T2) positioned asymmetrically around the heater. Airflow modifies the thermal distribution across the sensing region, producing a differential temperature response that can be used to characterize airflow. The project encompasses the complete engineering development process, from theoretical investigation and circuit simulation to PCB design, hardware implementation and experimental validation.
+This project develops a calorimetric thermal anemometer. A central heater creates a thermal field in the airflow channel; airflow changes the heat transfer around the sensing region. The ambient-temperature thermistor `Ta` and thermal sensing thermistor `Ts` are used to measure the resulting response.
 
-This repository contains the technical documentation, design files, simulation results, experimental datasets and development records generated throughout the project.
+The repository is the engineering record for the design, simulations, firmware and data acquisition, wind-tunnel validation, analysis, and demonstration.
 
-## 2. Operating Principle
+## System architecture
 
-The anemometer operates on the calorimetric principle of thermal transport. A heating element generates a localized thermal field within the airflow channel. In the absence of airflow, the temperature distribution around the heater is approximately symmetric. When airflow is introduced, convective heat transfer modifies this distribution, creating a temperature difference between the two sensing elements. The differential temperature response is therefore related to the magnitude and direction of airflow.
+| Subsystem | Function |
+| --- | --- |
+| Heater and control circuit | Generates and regulates the thermal field |
+| `Ta` thermistor | Measures ambient temperature |
+| `Ts` thermistor | Measures the heater's thermal response |
+| Signal conditioning and DAQ | Acquires and records sensor measurements |
 
-The system incorporates:
+See [01_Project_Overview](01_Project_Overview/) for the system description and architecture diagram.
 
-- A central heating element for generating the thermal field.
-- An NTC Thermistor Ta to measure ambient temperature, and another NTC Ts for monitoring thermal distribution from the heater.
-- Electronic circuitry for heater control (operating in constant temperature mode) and temperature measurement.
-- A data acquisition system for processing and recording sensor outputs.
+## Repository structure
 
-## 3. System Architecture
+```text
+Calorimetric-Thermal-Anemometer-CTA/
+├── README.md
+├── 01_Project_Overview/
+│   ├── System_Architecture.png
+│   └── System_Description.md
+├── 02_Theory_and_Design/
+│   ├── Sensing_Principle.md
+│   └── Design_Calculations.pdf
+├── 03_Hardware_Development/                 # G1 — Circuit and PCB
+│   ├── Schematics/
+│   ├── PCB_Layout/
+│   ├── Gerber_Files/
+│   ├── 3D_Printing_Files/                   # Existing sensor-head CAD and STL files
+│   └── BOM.xlsx
+├── 04_Circuit_&_Thermal_Simulations/        # G2 — Circuit and thermal-fluid simulations
+│   ├── LTspice/
+│   ├── COMSOL/
+│   │   ├── Geometry/
+│   │   ├── Steady_State/
+│   │   ├── Transient/
+│   │   └── Sensor_Spacing_Optimisation/
+│   └── Simulation_Results/
+├── 05_Firmware_and_DAQ/                     # G3 — Firmware and data acquisition
+│   ├── STM32_Firmware/
+│   ├── DAQ_Software/
+│   └── README.md
+├── 06_Experimental_Validation/              # G4 — Wind-tunnel experiments
+│   ├── Wind_Tunnel_Setup/
+│   ├── Raw_Data/
+│   ├── Calibration/
+│   └── Transient_Response/
+├── 07_Data_Analysis/                        # G5 — Processing and performance evaluation
+│   ├── Python_Scripts/
+│   ├── Performance_Evaluation/
+│   ├── Uncertainty_Analysis/
+│   └── Figures/
+├── 08_Reports_and_Documentation/
+│   └── Group_Technical_Report.pdf
+└── 09_Images_and_Media/                     # G6 — Dynamic-measurement demonstration
+    ├── Hardware_Photos/
+    └── Demonstration_Video.mp4
+```
 
-Read it as: |        Subsystem       |                      Function                      |
+The numbered directories are organized around the project deliverables. `G1`–`G6` identify the corresponding work packages; add the relevant design files, measurements, and report evidence to their directories as they become available.
 
-- |     Heating element    |            Generates the thermal field             |
-- |   Temperature sensors  | Measure upstream and downstream thermal variations |
-- | Heater control circuit |            Regulates heater operation              |
-- |   Signal conditioning  |    Interfaces with temperature sensing elements    |
-- |     Data acquisition   |      Acquires and processes sensor measurements    |
+## Tools
 
-## 4. Hardware Development
+| Tool or technology | Application |
+| --- | --- |
+| Altium Designer | Schematic capture and PCB design |
+| LTspice | Circuit simulation |
+| COMSOL | Thermal-fluid simulation and sensor-placement optimisation |
+| STM32 Nucleo | Embedded control and data acquisition |
+| Python | Experimental data processing and visualisation |
+| SPI | Peripheral communication |
 
-A custom PCB was designed to integrate the sensing, heating, control and measurement electronics.
+## Project status
 
-Hardware development includes:
+The repository structure is prepared for the project records. Existing sensor-head CAD and STL files are in `03_Hardware_Development/3D_Printing_Files`; other deliverables should be added to the corresponding directories.
 
-- The Sensor Head: Heater drive and temperature regulation circuitry.
-- Dual temperature sensing channels.
-- Analogue Front-End: Signal conditioning using acquisition to an ADC.
-- PCB schematic capture, layout and fabrication.
+## Authors
 
+<<<<<<< HEAD
 Particular attention was given to the physical placement of the heater and sensing elements to minimise unwanted thermal coupling with the main electronics.
 
 ## 5. Simulation and Design Validation
@@ -108,3 +153,9 @@ The repository is maintained as a continuously updated record of the design iter
  - Song Xin | M.Sc. in EEE, Sensor Systems Engineering | Imperial College London
  - Nora Chen | M.Sc. in EEE, Sensor Systems Engineering | Imperial College London
  
+=======
+- Arsh Malik — M.Sc. in EEE, Sensor Systems Engineering, Imperial College London
+- Sofia Aikaterini Michanetzi — M.Sc. in EEE, Sensor Systems Engineering, Imperial College London
+- Song Xin — M.Sc. in EEE, Sensor Systems Engineering, Imperial College London
+- Nora Chen — M.Sc. in EEE, Sensor Systems Engineering, Imperial College London
+>>>>>>> 90e74eb934319c1432be690ff29e644c6fa9ba8b
