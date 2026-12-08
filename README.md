@@ -70,18 +70,19 @@ Experimental datasets, measurement records, photographs and analysis are maintai
 
 ## 7. Repository Contents
 
-This repository serves as a comprehensive engineering record of the project, covering the development process from initial design to hardware validation.
+Use the following folders when uploading coursework materials. The G1–G6 references link to the folders that can be cited in the group report.
 
-It includes:
-
-- Theoretical background and design calculations.
-- Electronic schematics and PCB design files.
-- Component specifications and datasheets.
-- Circuit simulation files and results.
-- Firmware and data acquisition code.
-- Experimental procedures and raw datasets.
-- Data processing, analysis and visualisation.
-- Hardware photographs and validation records.
+| Folder | Materials to upload |
+| --- | --- |
+| [01 Project Overview](01_Project_Overview/) | System description and architecture diagram |
+| [02 Theory and Design](02_Theory_and_Design/) | Sensing principle, thermistor selection and design calculations |
+| [03 Hardware Development](03_Hardware_Development/) (G1) | [Schematics](03_Hardware_Development/Schematics/), [PCB layout](03_Hardware_Development/PCB_Layout/), [Gerber files](03_Hardware_Development/Gerber_Files/) and bill of materials |
+| [04 Circuit & Thermal Simulations](04_Circuit_%26_Thermal_Simulations/) (G2) | [LTspice circuits](04_Circuit_%26_Thermal_Simulations/LTspice/), [COMSOL models and studies](04_Circuit_%26_Thermal_Simulations/COMSOL/) and [exported results](04_Circuit_%26_Thermal_Simulations/Simulation_Results/) |
+| [05 Firmware and DAQ](05_Firmware_and_DAQ/) (G3) | STM32 firmware, acquisition software and run instructions |
+| [06 Experimental Validation](06_Experimental_Validation/) (G4) | Wind-tunnel setup, [raw measurements](06_Experimental_Validation/Raw_Data/), calibration records and transient runs |
+| [07 Data Analysis](07_Data_Analysis/) (G5) | Python scripts, performance evaluation, uncertainty analysis and figures |
+| [08 Reports and Documentation](08_Reports_and_Documentation/) | Final group technical report PDF |
+| [09 Images and Media](09_Images_and_Media/) (G6) | Demonstration video (up to two minutes) and [hardware photos](09_Images_and_Media/Hardware_Photos/) |
 
 ## 8. Tools and Technologies
 
