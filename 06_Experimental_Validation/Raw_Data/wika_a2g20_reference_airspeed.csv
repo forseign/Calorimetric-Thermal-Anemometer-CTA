@@ -1,0 +1,11 @@
+temperature_c,knob_selector,knob_position,reference_m_s
+20,Low,,4.85
+20,Medium,,6.92
+20,High,,9.68
+20,Cal,0,3.30
+20,Cal,1,4.53
+20,Cal,2,5.77
+20,Cal,3,7.11
+20,Cal,4,8.44
+20,Cal,5,9.42
+20,Cal,6,9.66
