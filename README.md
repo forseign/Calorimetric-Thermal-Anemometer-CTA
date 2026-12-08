@@ -92,7 +92,7 @@ Read it as: |      Tool / Technology     |                   Application        
 - |        STM32-NUCLEO        |     Embedded control and data acquisition      |
 - |           Python           | Experimental data processing and visualisation |
 - |            SPI             |              Peripheral communication          |
--  |            COMSOL             |              thermal-fluid simulation and sensor placement optimisation          |
+-  |            COMSOL             |              Thermal-fluid simulation and sensor placement optimisation          |
 
 ## 9. Project Status
 
