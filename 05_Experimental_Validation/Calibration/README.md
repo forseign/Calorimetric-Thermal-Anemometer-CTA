@@ -10,4 +10,4 @@ Open the [original reference readings](../Raw_Data/wika_a2g20_reference_airspeed
 
 Across positions 0–6, the measured airspeed spans 3.30–9.66 m/s. The fit gives R² = 0.9798 and a root-mean-square error of 0.3233 m/s. For example, at position 0 the fitted value is 3.51 m/s and the recorded value is 3.30 m/s.
 
-The [group report, PDF page 7](../../08_Reports_and_Documentation/T-Sensors%2C%20Group-01%20Report.pdf#page=7) shows the measurements in Figure 12, the curves in Figure 13 and the fit statistics in Table 1.
+The [group report, PDF page 7](../../07_Reports_and_Documentation/T-Sensors%2C%20Group-01%20Report.pdf#page=7) shows the measurements in Figure 12, the curves in Figure 13 and the fit statistics in Table 1.

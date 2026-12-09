@@ -17,51 +17,36 @@ The repository is the engineering record for the design, simulations, firmware a
 | `Ts` thermistor | Measures the heater's thermal response |
 | Signal conditioning and DAQ | Acquires and records sensor measurements |
 
-See [01_Project_Overview](01_Project_Overview/) for the system description and architecture diagram.
+Project overview and sensing theory materials belong in [01_Overview_and_theory](01_Overview_and_theory/).
 
 ## Repository structure
 
 ```text
 Calorimetric-Thermal-Anemometer-CTA/
 ├── README.md
-├── 01_Project_Overview/
-│   ├── System_Architecture.png
-│   └── System_Description.md
-├── 02_Theory_and_Design/
-│   ├── Sensing_Principle.md
-│   └── Design_Calculations.pdf
-├── 03_Hardware_Development/                 # G1 — Circuit and PCB
-│   ├── Schematics/
-│   ├── PCB_Layout/
+├── 01_Overview_and_theory/
+├── 02_Hardware_Development/
+│   ├── 3D_Printing_Files/
 │   ├── Gerber_Files/
-│   ├── 3D_Printing_Files/                   # Existing sensor-head CAD and STL files
-│   └── BOM.xlsx
-├── 04_Circuit_&_Thermal_Simulations/        # G2 — Circuit and thermal-fluid simulations
-│   ├── LTspice/
+│   ├── PCB_Layout/
+│   └── Schematics/
+├── 03_Circuit_&_Thermal_Simulations/
 │   ├── COMSOL/
-│   │   ├── Geometry/
-│   │   ├── Steady_State/
-│   │   ├── Transient/
-│   │   └── Sensor_Spacing_Optimisation/
+│   ├── LTspice/
 │   └── Simulation_Results/
-├── 05_Firmware_and_DAQ/                     # G3 — Firmware and data acquisition
-│   ├── STM32_Firmware/
+├── 04_Firmware_and_DAQ/
 │   ├── DAQ_Software/
-│   └── README.md
-├── 06_Experimental_Validation/              # G4 — Wind-tunnel experiments
-│   ├── Wind_Tunnel_Setup/
-│   ├── Raw_Data/
+│   └── STM32_Firmware/
+├── 05_Experimental_Validation/
 │   ├── Calibration/
-├── 07_Data_Analysis/                        # G5 — Processing and performance evaluation
-│   ├── Python_Scripts/
-│   ├── Performance_Evaluation/
-│   ├── Uncertainty_Analysis/
-│   └── Figures/
-├── 08_Reports_and_Documentation/
-│   └── Group_Technical_Report.pdf
-└── 09_Images_and_Media/                     # G6 — Dynamic-measurement demonstration
-    ├── Hardware_Photos/
-    └── Demonstration_Video.mp4
+│   ├── Raw_Data/
+│   ├── Transient_Response/
+│   └── Wind_Tunnel_Setup/
+├── 06_Data_Analysis/
+│   └── Python_Scripts/
+├── 07_Reports_and_Documentation/
+└── 08_Images_and_Media/
+    └── Hardware_Photos/
 ```
 
 The numbered directories are organized around the project deliverables. `G1`–`G6` identify the corresponding work packages; add the relevant design files, measurements, and report evidence to their directories as they become available.
@@ -70,15 +55,14 @@ Use the following folders when uploading coursework materials. The G1–G6 refer
 
 | Folder | Materials to upload |
 | --- | --- |
-| [01 Project Overview](01_Project_Overview/) | System description and architecture diagram |
-| [02 Theory and Design](02_Theory_and_Design/) | Sensing principle, thermistor selection and design calculations |
-| [03 Hardware Development](03_Hardware_Development/) (G1) | [Schematics](03_Hardware_Development/Schematics/), [PCB layout](03_Hardware_Development/PCB_Layout/), [Gerber files](03_Hardware_Development/Gerber_Files/) and bill of materials |
-| [04 Circuit & Thermal Simulations](04_Circuit_%26_Thermal_Simulations/) (G2) | [LTspice circuits](04_Circuit_%26_Thermal_Simulations/LTspice/), [COMSOL models and studies](04_Circuit_%26_Thermal_Simulations/COMSOL/) and [exported results](04_Circuit_%26_Thermal_Simulations/Simulation_Results/) |
-| [05 Firmware and DAQ](05_Firmware_and_DAQ/) (G3) | STM32 firmware, acquisition software and run instructions |
-| [06 Experimental Validation](06_Experimental_Validation/) (G4) | Wind-tunnel setup, [raw measurements](06_Experimental_Validation/Raw_Data/), calibration records and transient runs |
-| [07 Data Analysis](07_Data_Analysis/) (G5) | Python scripts, performance evaluation, uncertainty analysis and figures |
-| [08 Reports and Documentation](08_Reports_and_Documentation/) | Final group technical report PDF |
-| [09 Images and Media](09_Images_and_Media/) (G6) | Demonstration video (up to two minutes) and [hardware photos](09_Images_and_Media/Hardware_Photos/) |
+| [01 Overview and theory](01_Overview_and_theory/) | System architecture, sensing principle, thermistor selection and design calculations |
+| [02 Hardware Development](02_Hardware_Development/) (G1) | [Schematics](02_Hardware_Development/Schematics/), [PCB layout](02_Hardware_Development/PCB_Layout/), [Gerber files](02_Hardware_Development/Gerber_Files/) and bill of materials |
+| [03 Circuit & Thermal Simulations](03_Circuit_%26_Thermal_Simulations/) (G2) | [LTspice circuits](03_Circuit_%26_Thermal_Simulations/LTspice/), [COMSOL models and studies](03_Circuit_%26_Thermal_Simulations/COMSOL/) and [exported results](03_Circuit_%26_Thermal_Simulations/Simulation_Results/) |
+| [04 Firmware and DAQ](04_Firmware_and_DAQ/) (G3) | STM32 firmware, acquisition software and run instructions |
+| [05 Experimental Validation](05_Experimental_Validation/) (G4) | Wind-tunnel setup, [raw measurements](05_Experimental_Validation/Raw_Data/), calibration records and transient runs |
+| [06 Data Analysis](06_Data_Analysis/) (G5) | Python scripts, performance evaluation, uncertainty analysis and figures |
+| [07 Reports and Documentation](07_Reports_and_Documentation/) | Final group technical report PDF |
+| [08 Images and Media](08_Images_and_Media/) (G6) | Demonstration video (up to two minutes) and [hardware photos](08_Images_and_Media/Hardware_Photos/) |
 
 ## Tools
 
@@ -93,7 +77,7 @@ Use the following folders when uploading coursework materials. The G1–G6 refer
 
 ## Project status
 
-The repository structure is prepared for the project records. Existing sensor-head CAD and STL files are in `03_Hardware_Development/3D_Printing_Files`; other deliverables should be added to the corresponding directories.
+The repository structure is prepared for the project records. Existing sensor-head CAD and STL files are in `02_Hardware_Development/3D_Printing_Files`; other deliverables should be added to the corresponding directories.
 
 ## Authors
 
