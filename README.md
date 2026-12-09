@@ -52,7 +52,6 @@ Calorimetric-Thermal-Anemometer-CTA/
 │   ├── Wind_Tunnel_Setup/
 │   ├── Raw_Data/
 │   ├── Calibration/
-│   └── Transient_Response/
 ├── 07_Data_Analysis/                        # G5 — Processing and performance evaluation
 │   ├── Python_Scripts/
 │   ├── Performance_Evaluation/
