@@ -1,4 +1,5 @@
 #include "ads1246.h"
+#include "dacta_config.h"
 
 #define CMD_RESET  0x06U
 #define CMD_START  0x08U
@@ -31,12 +32,7 @@ HAL_StatusTypeDef ADS1246_Init(ADS1246_Handle *d)
     uint8_t command = CMD_RESET;
 
     adc_deselect(d);
-    HAL_Delay(16U);
-
-    if (HAL_GPIO_ReadPin(DACTA_ADC_RESET_MON_GPIO_Port,
-                         DACTA_ADC_RESET_MON_Pin) == GPIO_PIN_RESET) {
-        return HAL_ERROR;
-    }
+    HAL_Delay(20U);
 
     adc_select(d);
     HAL_StatusTypeDef status = HAL_SPI_Transmit(d->spi, &command, 1U, 100U);
